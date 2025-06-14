@@ -1,4 +1,4 @@
-A USB Class Compliant audio interface is a device that can be plugged into a computer and function without the need for additional proprietary software, known as drivers. This "plug-and-play" capability is due to the device utilizing generic drivers pre-installed on the operating system.
+A USB Class Compliant audio interface is a device that can be plugged into a computer and works without the need for additional proprietary software, known as drivers. This "plug-and-play" capability is due to the device utilizing generic drivers pre-installed on the operating system.
 
 ## Understanding USB Class Compliance
 
@@ -8,7 +8,7 @@ An external device that is USB Class Compliant will work immediately ("out-of-th
 
 ## USB Audio Class Compliant Interfaces
 
-Many controllers with integrated audio interfaces often feature a USB Audio Class compliant interface. USB Audio Class compliant audio interfaces, both stand-alone and integrated into controllers, generally do not require any special drivers. Sound cards that are advertised for use with iOS devices are class compliant.
+USB Audio Class compliant audio interfaces generally do not require any special drivers. Sound cards that are advertised for use with Linux are class compliant.
 
 ## Determining USB Class Compliance Before Purchase
 
