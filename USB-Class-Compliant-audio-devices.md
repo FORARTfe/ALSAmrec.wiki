@@ -66,10 +66,3 @@ Follow these steps to set up your audio interface with a mobile application:
 * **USB Hub**: Use a powered USB hub to ensure a stable power supply to the audio interface.
 * **Interference**: Reduce interference by minimizing other USB devices connected to the hub.
 * **Firmware Update**: Check for available firmware updates for your audio interface, as these may resolve connectivity issues.
-
-#### Phasey-Sounding or Doubled Audio
-
-This issue often occurs when both your audio interface and the mobile application are monitoring the input signal simultaneously, leading to phase cancellation or doubling.
-
-* **Disable Direct Monitoring on Audio Interface**: Consult your audio interface manual to disable direct monitoring.
-* **Disable Monitoring in Application**: Go to the audio settings in the application and disable input monitoring if your interface handles it.
