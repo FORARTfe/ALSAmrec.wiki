@@ -1,5 +1,3 @@
-# USB Class Compliant Audio Interfaces
-
 A USB Class Compliant audio interface is a device that can be plugged into a computer and function without the need for additional proprietary software, known as drivers. This "plug-and-play" capability is due to the device utilizing generic drivers pre-installed on the operating system.
 
 ## Understanding USB Class Compliance
