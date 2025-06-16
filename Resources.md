@@ -8,6 +8,7 @@ Repos:
 - https://github.com/knutopia/Modlogr
 - https://github.com/anselbrandt/pi-recorder
 - https://github.com/maniac0r/rpi-usb-audio-tweaks
+- https://github.com/DarkTherapy/ARecord
 - https://www.richardmudhar.com/blog/2016/01/timed-audio-field-recorder-with-a-raspberry-pi-cirrus-logic-audio-card/
 
 Similar projects:
@@ -55,3 +56,8 @@ Audio Bit Rate and File Size Calculators:
 OpenWRT:
 - [How to build OpenWrt minimal image, or a custom firmware](https://www.pcsuggest.com/build-openwrt-minimal-image-custom-firmware/)
 - [Use Android Phone as advance router using OpenWrt](https://dev.to/varunpalekar/use-android-phone-as-advance-router-using-openwrt-26hf)
+
+Vumeters:
+- https://github.com/metal3d/bashsimplecurses/blob/master/examples/vumeter.sh
+- https://github.com/mariogeiger/vumeter
+- https://www.linuxquestions.org/questions/linux-general-1/arecord-displaying-vu-meter-from-a-script-4175435091/
