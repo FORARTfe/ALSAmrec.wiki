@@ -17,6 +17,12 @@ Similar projects:
 Hotplug:
 - https://bbs.archlinux.org/viewtopic.php?id=173317
 
+Bash:
+- https://github.com/mrdotx/shell
+- https://github.com/etiennedemoulin/aes67-linux-driver
+- https://github.com/reluekiss/alsa-scripts
+- https://github.com/SaberMage/Alsa-USB
+
 exFAT:
 
 
@@ -61,3 +67,6 @@ Vumeters:
 - https://github.com/metal3d/bashsimplecurses/blob/master/examples/vumeter.sh
 - https://github.com/mariogeiger/vumeter
 - https://www.linuxquestions.org/questions/linux-general-1/arecord-displaying-vu-meter-from-a-script-4175435091/
+- https://github.com/pimoroni/pivumeter
+- https://github.com/pimoroni/pivumeter-pulseaudio
+- https://github.com/Grannik/mAmixer
