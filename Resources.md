@@ -23,8 +23,6 @@ Bash:
 - https://github.com/reluekiss/alsa-scripts
 - https://github.com/SaberMage/Alsa-USB
 
-exFAT:
-
 
 Raspberry:
 - https://www.researchgate.net/profile/Roy-Longbottom/publication/327467963_Raspberry_Pi_3B_32_bit_and_64_bit_Benchmarks_and_Stress_Tests/links/5b91053692851c6b7ec939b3/Raspberry-Pi-3B-32-bit-and-64-bit-Benchmarks-and-Stress-Tests.pdf
@@ -43,14 +41,6 @@ SD cards:
 - [Raspberry Pi microSD card performance comparison](https://www.jeffgeerling.com/blog/2019/raspberry-pi-microsd-card-performance-comparison-2019)
 - [Best microSD Cards for Raspberry Pi](https://bret.dk/best-raspberry-pi-micro-sd-cards/#Raspberry-Pi-3-Model-B)
 - [Best microSD Cards for Raspberry Pi 2025](https://www.tomshardware.com/best-picks/raspberry-pi-microsd-cards)
-
-USB Class Compliant audio:
-- [What does USB Class Compliant mean?](https://web.archive.org/web/20240304024310/https://kb.audiomodeling.com/en/c/grow-your-knowledge/d/what-does-usb-class-compliant-mean/)
-- [Using Audio Interfaces](https://wiki.loopypro.com/Using_Audio_Interfaces)
-- [MIXX Hardware Compatibility](https://github.com/mixxxdj/mixxx/wiki/Hardware-Compatibility)
-- [USB Audio Class](https://jimmywongiot.com/2020/04/08/usb-audio-class/)
-- 
-- [List of Working/Non Working Class Compliant USB Interfaces](https://www.mpc-forums.com/viewtopic.php?f=48&t=211654) / [USB Class Compliance: For Discussion of Issues & Bugs](https://www.mpc-forums.com/viewtopic.php?f=48&t=211575)
 
 Android remote control apps:
 - [Home App for Android](https://github.com/Domi04151309/HomeApp#readme)
