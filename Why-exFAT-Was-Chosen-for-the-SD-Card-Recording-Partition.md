@@ -1,6 +1,7 @@
-# Why exFAT Was Chosen for the SD Card Recording Partition
+One of the critical components of this our setup is the SD card used for storing recorded audio data. 
+After evaluating several filesystem options, **exFAT** was selected as the preferred format for the recording partition. 
 
-The **hALSAmrec** project is designed for headless, multitrack audio recording using ALSA. One of the critical components of this setup is the SD card used for storing recorded audio data. After evaluating several filesystem options, **exFAT** was selected as the preferred format for the recording partition. Here's why:
+Here's why:
 
 ## ✅ Cross-Platform Compatibility
 
