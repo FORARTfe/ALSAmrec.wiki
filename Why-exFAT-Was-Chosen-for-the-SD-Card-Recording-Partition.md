@@ -43,7 +43,9 @@ exFAT does not require complex permission management or journaling, making it ea
 
 By choosing **exFAT**, the hALSAmrec project ensures **maximum compatibility, performance, and reliability** for audio recording on SD cards, making it the most practical choice for a wide range of users and devices.
 
+---
 
+### References
 
 - [Should my SD card be NTFS or exFAT?](https://darwinsdata.com/should-my-sd-card-be-ntfs-or-exfat/)
 - [Exfat Vs Ntfs: Choosing The Optimal File System For Your Sd Card For Seamless Data Management](https://vtechinsider.com/exfat-vs-ntfs-for-sd-card/)
