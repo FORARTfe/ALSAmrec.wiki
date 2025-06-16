@@ -71,3 +71,4 @@ For maximum compatibility and ease of use, choosing a class compliant audio inte
 - [Loopy Pro Wiki: Using Audio Interfaces](https://wiki.loopypro.com/Using_Audio_Interfaces)
 - [Mixxx Hardware Compatibility](https://github.com/mixxxdj/mixxx/wiki/Hardware-Compatibility)
 - [Jimmy Wong IoT: USB Audio Class](https://jimmywongiot.com/2020/04/08/usb-audio-class/)
+- [List of Working/Non Working Class Compliant USB Interfaces](https://www.mpc-forums.com/viewtopic.php?f=48&t=211654) / [USB Class Compliance: For Discussion of Issues & Bugs](https://www.mpc-forums.com/viewtopic.php?f=48&t=211575)
