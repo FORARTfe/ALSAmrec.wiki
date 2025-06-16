@@ -32,12 +32,12 @@ exFAT does not require complex permission management or journaling, making it ea
 
 ## Summary
 
-| Filesystem | Max File Size | OS Compatibility     | Flash Optimization | Journaling | Recommended |
-|------------|----------------|----------------------|--------------------|------------|-------------|
-| FAT32      | 4GB            | ✅ Universal          | ✅ Yes              | ❌ No       | ❌ No        |
-| NTFS       | 16TB+          | ✅ Win / ⚠️ Linux/mac | ❌ No               | ✅ Yes      | ❌ No        |
-| EXT4       | 1EB            | ✅ Linux only         | ✅ Yes              | ✅ Yes      | ❌ No        |
-| **exFAT**  | 16EB           | ✅ Universal          | ✅ Yes              | ❌ No       | ✅ Yes       |
+| Filesystem | Max File Size | OS Compatibility     | Flash Optimization | Journaling |
+|------------|----------------|----------------------|--------------------|------------|
+| FAT32      | 4GB            | ✅ Universal          | ✅ Yes              | ❌ No       |
+| NTFS       | 16TB+          | ✅ Win / ⚠️ Linux/mac | ❌ No               | ✅ Yes      |
+| EXT4       | 1EB            | ✅ Linux only         | ✅ Yes              | ✅ Yes      |
+| **exFAT**  | 16EB           | ✅ Universal          | ✅ Yes              | ❌ No       |
 
 ---
 
