@@ -1,4 +1,4 @@
-A **USB Class Compliant** device adheres to a standardized USB device class specification, allowing it to work without the need for proprietary drivers. In the context of audio, this refers to the **USB Audio Class** specification, which defines how audio data is transmitted over USB.
+An **USB Class Compliant** device adheres to a standardized USB device class specification, allowing it to work without the need for proprietary drivers. In the context of audio, this refers to the **USB Audio Class** specification, which defines how audio data is transmitted over USB.
 
 If an audio interface is **USB Audio Class Compliant**, it means it can be used **plug-and-play** with most modern operating systems (Windows, macOS, Linux, iOS, Android) without requiring additional drivers.
 
