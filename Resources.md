@@ -72,3 +72,9 @@ Other:
 - https://github.com/maniac0r/rpi-usb-audio-tweaks
 - https://github.com/knutopia/Modlogr
 - https://github.com/anselbrandt/pi-recorder
+
+
+OpenWRT Web interface:
+- https://openwrt.org/docs/guide-user/services/webserver/uhttpd
+- https://forum.openwrt.org/t/example-of-web-interface-using-uhttpd-and-lua/67181
+- https://blog.bimal1412.com.np/writing-bash-cgi-application-for-openwrt
