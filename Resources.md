@@ -58,8 +58,14 @@ Vumeters:
 - https://github.com/mariogeiger/vumeter
 - https://www.linuxquestions.org/questions/linux-general-1/arecord-displaying-vu-meter-from-a-script-4175435091/
 - https://github.com/pimoroni/pivumeter
-- https://github.com/pimoroni/pivumeter-pulseaudio
 - https://github.com/Grannik/mAmixer
+- https://github.com/matteovinci/angular-vumeter
+- https://github.com/project-owner/PeppyMeter
+
+Alsamixer:
+- https://github.com/JiriSko/amixer-webui
+- https://www.linuxquestions.org/questions/linux-software-2/alsa-vumeter-html-4175731494/
+- https://bbs.archlinux.org/viewtopic.php?id=89648
 
 Other:
 - https://dikant.de/2018/02/28/raspberry-xr18-recorder/
